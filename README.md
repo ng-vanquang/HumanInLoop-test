@@ -63,3 +63,5 @@ python HumanInLoopFn.py "Your topic here"
 - Adjust `max_rounds` to change the maximum number of revision cycles
 - Modify the `fake_llm_response` function in `HumanInLoopFn.py` to customize agent behaviors
 - Replace simulated responses with real LLM calls for production use
+
+@Code by ngvanquang
